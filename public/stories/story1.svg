@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6B6B"/>
+      <stop offset="50%" style="stop-color:#FF8E53"/>
+      <stop offset="100%" style="stop-color:#FEC89A"/>
+    </linearGradient>
+  </defs>
+  <rect width="390" height="844" fill="url(#bg1)"/>
+  <circle cx="195" cy="300" r="80" fill="rgba(255,255,255,0.2)"/>
+  <circle cx="320" cy="150" r="40" fill="rgba(255,255,255,0.15)"/>
+  <circle cx="70" cy="450" r="60" fill="rgba(255,255,255,0.1)"/>
+  <text x="195" y="520" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="64" font-weight="700" fill="white">NEW DROP</text>
+  <text x="195" y="580" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="500" fill="rgba(255,255,255,0.9)">Summer Collection 2024</text>
+  <rect x="130" y="620" width="130" height="50" rx="25" fill="white"/>
+  <text x="195" y="652" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="600" fill="#FF6B6B">Shop Now</text>
+</svg>
+

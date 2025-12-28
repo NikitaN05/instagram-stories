@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844">
+  <defs>
+    <linearGradient id="bg7" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#F7971E"/>
+      <stop offset="100%" style="stop-color:#FFD200"/>
+    </linearGradient>
+  </defs>
+  <rect width="390" height="844" fill="url(#bg7)"/>
+  <rect x="120" y="180" width="150" height="200" rx="15" fill="rgba(255,255,255,0.2)" transform="rotate(-5 195 280)"/>
+  <rect x="130" y="190" width="130" height="160" rx="10" fill="rgba(255,255,255,0.3)" transform="rotate(-5 195 280)"/>
+  <text x="195" y="500" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="48" font-weight="700" fill="white">RECIPE</text>
+  <text x="195" y="555" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="48" font-weight="700" fill="white">TIME 🍳</text>
+  <text x="195" y="615" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="500" fill="rgba(255,255,255,0.95)">Swipe up for the recipe</text>
+  <path d="M175 670 L195 700 L215 670" stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>
+

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844">
+  <defs>
+    <linearGradient id="bg8" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8E2DE2"/>
+      <stop offset="100%" style="stop-color:#4A00E0"/>
+    </linearGradient>
+  </defs>
+  <rect width="390" height="844" fill="url(#bg8)"/>
+  <rect x="95" y="200" width="200" height="200" rx="100" fill="rgba(255,255,255,0.1)"/>
+  <text x="195" y="320" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="72" fill="white">🎵</text>
+  <text x="195" y="500" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="40" font-weight="700" fill="white">NOW PLAYING</text>
+  <text x="195" y="560" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="500" fill="rgba(255,255,255,0.9)">Summer Hits 2024</text>
+  <rect x="80" y="620" width="230" height="8" rx="4" fill="rgba(255,255,255,0.3)"/>
+  <rect x="80" y="620" width="140" height="8" rx="4" fill="white"/>
+  <text x="80" y="660" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="rgba(255,255,255,0.7)">2:34</text>
+  <text x="310" y="660" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="rgba(255,255,255,0.7)">4:12</text>
+</svg>
+

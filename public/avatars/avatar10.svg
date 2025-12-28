@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="av10bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#212121"/>
+      <stop offset="100%" style="stop-color:#424242"/>
+    </linearGradient>
+    <linearGradient id="gold10" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD700"/>
+      <stop offset="50%" style="stop-color:#FFF8DC"/>
+      <stop offset="100%" style="stop-color:#DAA520"/>
+    </linearGradient>
+  </defs>
+  <circle cx="50" cy="50" r="50" fill="url(#av10bg)"/>
+  <!-- VIP / Exclusive person -->
+  <circle cx="50" cy="40" r="14" fill="#1a0a00"/>
+  <circle cx="50" cy="42" r="12" fill="#FFDAB9"/>
+  <circle cx="45" cy="40" r="2" fill="#333"/>
+  <circle cx="55" cy="40" r="2" fill="#333"/>
+  <!-- Sunglasses -->
+  <rect x="38" y="37" width="10" height="6" rx="1" fill="#000"/>
+  <rect x="52" y="37" width="10" height="6" rx="1" fill="#000"/>
+  <line x1="48" y1="40" x2="52" y2="40" stroke="#000" stroke-width="2"/>
+  <path d="M46 48 Q50 50 54 48" stroke="#333" stroke-width="1" fill="none"/>
+  <path d="M50 54 C28 54 20 75 20 95 L80 95 C80 75 72 54 50 54" fill="#000"/>
+  <!-- Gold chain -->
+  <ellipse cx="50" cy="62" rx="12" ry="4" fill="none" stroke="url(#gold10)" stroke-width="2"/>
+  <!-- Crown -->
+  <text x="50" y="18" text-anchor="middle" font-size="16">👑</text>
+</svg>

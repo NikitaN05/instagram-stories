@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#667eea"/>
+      <stop offset="100%" style="stop-color:#764ba2"/>
+    </linearGradient>
+  </defs>
+  <rect width="390" height="844" fill="url(#bg2)"/>
+  <polygon points="195,150 280,350 110,350" fill="rgba(255,255,255,0.15)"/>
+  <polygon points="300,400 350,550 250,550" fill="rgba(255,255,255,0.1)"/>
+  <polygon points="80,500 130,620 30,620" fill="rgba(255,255,255,0.12)"/>
+  <text x="195" y="480" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="72" font-weight="800" fill="white">-30%</text>
+  <text x="195" y="540" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="500" fill="rgba(255,255,255,0.95)">FLASH SALE</text>
+  <text x="195" y="590" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="400" fill="rgba(255,255,255,0.8)">Limited time only</text>
+  <rect x="120" y="640" width="150" height="50" rx="25" fill="rgba(255,255,255,0.95)"/>
+  <text x="195" y="673" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="600" fill="#667eea">Get Deal →</text>
+</svg>
+

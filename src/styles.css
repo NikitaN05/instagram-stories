@@ -1,0 +1,909 @@
+/* ===================================
+   Instagram Stories - Premium UI Styles
+   Mobile-first design (390x844)
+   =================================== */
+
+/* CSS Variables for theming */
+:root {
+  /* Colors */
+  --bg-primary: #000000;
+  --bg-secondary: #0a0a0a;
+  --bg-tertiary: #121212;
+  --bg-card: #1a1a1a;
+  
+  --text-primary: #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.7);
+  --text-tertiary: rgba(255, 255, 255, 0.5);
+  
+  /* Instagram gradient */
+  --gradient-instagram: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  --gradient-ring: linear-gradient(135deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+  
+  /* Spacing */
+  --phone-width: 390px;
+  --phone-height: 844px;
+  --safe-area-top: 47px;
+  --safe-area-bottom: 34px;
+  --bottom-nav-height: 56px;
+  
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+  --transition-slow: 400ms ease;
+  
+  /* Shadows */
+  --shadow-soft: 0 2px 20px rgba(0, 0, 0, 0.3);
+  --shadow-strong: 0 8px 40px rgba(0, 0, 0, 0.6);
+}
+
+/* Reset & Base */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f0f23 100%);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button {
+  font-family: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: inherit;
+}
+
+/* ===================================
+   App Container & Phone Frame
+   =================================== */
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.phone-frame {
+  width: var(--phone-width);
+  height: var(--phone-height);
+  max-height: 95vh;
+  background: var(--bg-primary);
+  border-radius: 50px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 
+    0 0 0 12px #1a1a1a,
+    0 0 0 14px #333,
+    var(--shadow-strong);
+}
+
+/* Phone notch */
+.phone-notch {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 160px;
+  height: 34px;
+  background: var(--bg-primary);
+  border-radius: 0 0 24px 24px;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.notch-speaker {
+  width: 60px;
+  height: 6px;
+  background: #2a2a2a;
+  border-radius: 3px;
+}
+
+.notch-camera {
+  width: 12px;
+  height: 12px;
+  background: #1a1a1a;
+  border-radius: 50%;
+  border: 2px solid #2a2a2a;
+}
+
+/* Phone content area */
+.phone-content {
+  height: 100%;
+  padding-top: var(--safe-area-top);
+  padding-bottom: calc(var(--safe-area-bottom) + var(--bottom-nav-height));
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.phone-content::-webkit-scrollbar {
+  display: none;
+}
+
+/* Phone home indicator */
+.phone-home-indicator {
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 134px;
+  height: 5px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 3px;
+  z-index: 200;
+}
+
+/* ===================================
+   App Header
+   =================================== */
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: var(--bg-primary);
+}
+
+.app-logo {
+  font-size: 26px;
+  font-weight: 500;
+  font-family: 'Billabong', 'Dancing Script', cursive, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--gradient-instagram);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: 1px;
+}
+
+.header-actions {
+  display: flex;
+  gap: 16px;
+}
+
+.icon-btn {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background var(--transition-fast);
+}
+
+.icon-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.icon-btn:active {
+  transform: scale(0.95);
+}
+
+/* ===================================
+   Story Tray
+   =================================== */
+
+.story-tray-container {
+  padding: 16px 0;
+  background: linear-gradient(
+    to bottom,
+    var(--bg-primary) 0%,
+    var(--bg-secondary) 100%
+  );
+}
+
+.story-tray {
+  display: flex;
+  gap: 12px;
+  padding: 0 16px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+.story-tray::-webkit-scrollbar {
+  display: none;
+}
+
+.story-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  transition: transform var(--transition-fast);
+}
+
+.story-item:active {
+  transform: scale(0.95);
+}
+
+/* Your Story - special styling */
+.story-item.your-story {
+  cursor: pointer;
+}
+
+.story-item.your-story .story-ring {
+  background: none;
+}
+
+.your-story-ring {
+  background: var(--bg-tertiary) !important;
+  border: 2px dashed rgba(255, 255, 255, 0.3);
+}
+
+.your-story-ring::before {
+  background: var(--bg-tertiary);
+}
+
+.add-story-badge {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 24px;
+  height: 24px;
+  background: #0095f6;
+  border-radius: 50%;
+  border: 3px solid var(--bg-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 5;
+  color: white;
+}
+
+/* Gradient ring */
+.story-ring {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  padding: 3px;
+  background: var(--gradient-ring);
+  position: relative;
+  transition: background var(--transition-normal);
+}
+
+.story-ring::before {
+  content: '';
+  position: absolute;
+  inset: 3px;
+  background: var(--bg-primary);
+  border-radius: 50%;
+}
+
+/* Viewed story - gray ring */
+.story-ring.viewed {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.story-item.viewed .story-username {
+  color: var(--text-tertiary);
+}
+
+.story-avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  position: relative;
+  z-index: 1;
+  border: 3px solid var(--bg-primary);
+}
+
+.story-username {
+  font-size: 12px;
+  color: var(--text-secondary);
+  max-width: 72px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: center;
+}
+
+/* Skeleton loaders */
+.story-item.skeleton {
+  pointer-events: none;
+}
+
+.story-avatar-skeleton {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: linear-gradient(
+    110deg,
+    var(--bg-tertiary) 8%,
+    var(--bg-card) 18%,
+    var(--bg-tertiary) 33%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  position: relative;
+  z-index: 1;
+  border: 3px solid var(--bg-primary);
+}
+
+.story-username-skeleton {
+  width: 50px;
+  height: 10px;
+  border-radius: 5px;
+  background: linear-gradient(
+    110deg,
+    var(--bg-tertiary) 8%,
+    var(--bg-card) 18%,
+    var(--bg-tertiary) 33%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* Error state */
+.story-tray-error {
+  padding: 32px 16px;
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.story-tray-error p {
+  margin-bottom: 12px;
+}
+
+.retry-btn {
+  padding: 10px 24px;
+  background: var(--gradient-instagram);
+  color: white;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: transform var(--transition-fast), opacity var(--transition-fast);
+}
+
+.retry-btn:hover {
+  opacity: 0.9;
+}
+
+.retry-btn:active {
+  transform: scale(0.95);
+}
+
+/* ===================================
+   Content Divider
+   =================================== */
+
+.content-divider {
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(255, 255, 255, 0.1),
+    transparent
+  );
+  margin: 0 16px;
+}
+
+/* ===================================
+   Feed Placeholder
+   =================================== */
+
+.feed-placeholder {
+  padding: 16px;
+  flex: 1;
+}
+
+.feed-card {
+  background: var(--bg-secondary);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.feed-card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+}
+
+.feed-avatar-skeleton {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(
+    110deg,
+    var(--bg-tertiary) 8%,
+    var(--bg-card) 18%,
+    var(--bg-tertiary) 33%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+.feed-info-skeleton {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.feed-name-skeleton {
+  width: 100px;
+  height: 12px;
+  border-radius: 6px;
+  background: linear-gradient(
+    110deg,
+    var(--bg-tertiary) 8%,
+    var(--bg-card) 18%,
+    var(--bg-tertiary) 33%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+.feed-location-skeleton {
+  width: 70px;
+  height: 10px;
+  border-radius: 5px;
+  background: linear-gradient(
+    110deg,
+    var(--bg-tertiary) 8%,
+    var(--bg-card) 18%,
+    var(--bg-tertiary) 33%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+.feed-image-skeleton {
+  width: 100%;
+  aspect-ratio: 1;
+  background: linear-gradient(
+    110deg,
+    var(--bg-tertiary) 8%,
+    var(--bg-card) 18%,
+    var(--bg-tertiary) 33%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+.feed-actions-skeleton {
+  display: flex;
+  gap: 16px;
+  padding: 12px 16px;
+}
+
+.feed-action-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: linear-gradient(
+    110deg,
+    var(--bg-tertiary) 8%,
+    var(--bg-card) 18%,
+    var(--bg-tertiary) 33%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+/* ===================================
+   Bottom Navigation
+   =================================== */
+
+.bottom-nav {
+  position: absolute;
+  bottom: var(--safe-area-bottom);
+  left: 0;
+  right: 0;
+  height: var(--bottom-nav-height);
+  background: var(--bg-primary);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 0 20px;
+  z-index: 50;
+}
+
+.nav-item {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  transition: all var(--transition-fast);
+  color: var(--text-secondary);
+}
+
+.nav-item:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.nav-item:active {
+  transform: scale(0.9);
+}
+
+.nav-item.active {
+  color: var(--text-primary);
+}
+
+.profile-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid transparent;
+  transition: border-color var(--transition-fast);
+}
+
+.profile-icon.active {
+  border-color: var(--text-primary);
+}
+
+.profile-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ===================================
+   Story Viewer Modal - Inside Phone Frame
+   =================================== */
+
+.story-viewer {
+  position: absolute;
+  inset: 0;
+  background: var(--bg-primary);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  outline: none;
+  animation: fadeIn var(--transition-normal);
+  border-radius: inherit;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Progress bars */
+.progress-bars {
+  display: flex;
+  gap: 4px;
+  padding: 52px 12px 8px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.6) 0%,
+    transparent 100%
+  );
+}
+
+.progress-segment {
+  flex: 1;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: white;
+  border-radius: 2px;
+  transition: width 50ms linear;
+}
+
+.progress-fill.paused {
+  /* Keep current width when paused */
+}
+
+/* Story header */
+.story-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 72px 12px 12px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.6) 0%,
+    transparent 100%
+  );
+}
+
+.story-user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.story-header-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid white;
+  object-fit: cover;
+}
+
+.story-header-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.story-header-username {
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+}
+
+.story-header-time {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.story-close-btn {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: white;
+  transition: background var(--transition-fast);
+}
+
+.story-close-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.story-close-btn:active {
+  transform: scale(0.9);
+}
+
+/* Story content area */
+.story-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.story-content.transitioning {
+  opacity: 0.7;
+  transform: scale(0.98);
+}
+
+.story-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transform: scale(1.02);
+  transition: 
+    opacity var(--transition-normal),
+    transform var(--transition-slow);
+}
+
+.story-image.loaded {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Loading state */
+.story-loading {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-secondary);
+}
+
+.story-loading-spinner {
+  width: 48px;
+  height: 48px;
+  border: 3px solid rgba(255, 255, 255, 0.2);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Tap zones (invisible but functional) */
+.tap-zone {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  pointer-events: none;
+}
+
+.tap-zone-left {
+  left: 0;
+  width: 40%;
+}
+
+.tap-zone-right {
+  right: 0;
+  width: 40%;
+}
+
+/* Pause indicator */
+.pause-indicator {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 64px;
+  height: 64px;
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: pulse 0.3s ease;
+  pointer-events: none;
+}
+
+@keyframes pulse {
+  0% {
+    transform: translate(-50%, -50%) scale(0.8);
+    opacity: 0;
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.1);
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+  }
+}
+
+/* ===================================
+   Responsive Adjustments
+   =================================== */
+
+/* Mobile devices - remove phone frame */
+@media (max-width: 430px) {
+  .app-container {
+    padding: 0;
+  }
+  
+  .phone-frame {
+    width: 100%;
+    height: 100vh;
+    max-height: none;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  
+  .phone-notch,
+  .phone-home-indicator {
+    display: none;
+  }
+  
+  .phone-content {
+    padding-top: env(safe-area-inset-top, 20px);
+    padding-bottom: calc(env(safe-area-inset-bottom, 20px) + var(--bottom-nav-height));
+  }
+  
+  .bottom-nav {
+    bottom: env(safe-area-inset-bottom, 0);
+  }
+  
+  .story-viewer {
+    border-radius: 0;
+  }
+  
+  .progress-bars {
+    padding-top: calc(env(safe-area-inset-top, 20px) + 12px);
+  }
+  
+  .story-header {
+    padding-top: calc(env(safe-area-inset-top, 20px) + 32px);
+  }
+}
+
+/* Very small screens */
+@media (max-width: 360px) {
+  .story-ring {
+    width: 64px;
+    height: 64px;
+  }
+  
+  .story-username {
+    max-width: 64px;
+    font-size: 11px;
+  }
+}
+
+/* Landscape on mobile - hide content */
+@media (max-height: 500px) and (orientation: landscape) {
+  .app-container::before {
+    content: 'Please rotate your device';
+    position: fixed;
+    inset: 0;
+    background: var(--bg-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    color: var(--text-secondary);
+    z-index: 9999;
+  }
+  
+  .phone-frame {
+    display: none;
+  }
+}
+
+/* Accessibility - reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Focus styles */
+.story-item:focus-visible,
+.icon-btn:focus-visible,
+.story-close-btn:focus-visible,
+.retry-btn:focus-visible,
+.nav-item:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 2px;
+}

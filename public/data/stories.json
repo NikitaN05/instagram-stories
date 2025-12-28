@@ -1,0 +1,73 @@
+[
+  {
+    "id": "1",
+    "user": "fashion_studio",
+    "avatar": "/avatars/avatar1.svg",
+    "image": "/stories/story1.svg",
+    "timestamp": "2h ago"
+  },
+  {
+    "id": "2",
+    "user": "deals_daily",
+    "avatar": "/avatars/avatar2.svg",
+    "image": "/stories/story2.svg",
+    "timestamp": "3h ago"
+  },
+  {
+    "id": "3",
+    "user": "good_vibes_only",
+    "avatar": "/avatars/avatar3.svg",
+    "image": "/stories/story3.svg",
+    "timestamp": "4h ago"
+  },
+  {
+    "id": "4",
+    "user": "content_creator",
+    "avatar": "/avatars/avatar4.svg",
+    "image": "/stories/story4.svg",
+    "timestamp": "5h ago"
+  },
+  {
+    "id": "5",
+    "user": "prize_hub",
+    "avatar": "/avatars/avatar5.svg",
+    "image": "/stories/story5.svg",
+    "timestamp": "6h ago"
+  },
+  {
+    "id": "6",
+    "user": "midnight_thoughts",
+    "avatar": "/avatars/avatar6.svg",
+    "image": "/stories/story6.svg",
+    "timestamp": "8h ago"
+  },
+  {
+    "id": "7",
+    "user": "chef_maria",
+    "avatar": "/avatars/avatar7.svg",
+    "image": "/stories/story7.svg",
+    "timestamp": "10h ago"
+  },
+  {
+    "id": "8",
+    "user": "beats_official",
+    "avatar": "/avatars/avatar8.svg",
+    "image": "/stories/story8.svg",
+    "timestamp": "12h ago"
+  },
+  {
+    "id": "9",
+    "user": "fit_journey",
+    "avatar": "/avatars/avatar9.svg",
+    "image": "/stories/story9.svg",
+    "timestamp": "14h ago"
+  },
+  {
+    "id": "10",
+    "user": "vip_access",
+    "avatar": "/avatars/avatar10.svg",
+    "image": "/stories/story10.svg",
+    "timestamp": "18h ago"
+  }
+]
+
